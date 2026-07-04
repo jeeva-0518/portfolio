@@ -1,0 +1,6 @@
+{
+  "name": "Armored Hero Portfolio",
+  "description": "A cinematic portfolio showcase featuring high-fidelity renders, interactive visual effects, and suit customization controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
